@@ -11,6 +11,7 @@ pre-`1.0`, the latest released `0.0.x` receives security fixes; older
 
 | Version | Status | Receives security fixes? |
 | :--- | :--- | :--- |
+| `0.0.25` (in development) | Not released | Yes, once released |
 | `0.0.24` (latest) | Released 2026-11-21 | Yes |
 | `0.0.23` | Released 2026-11-20 | No |
 | `0.0.22` | Released 2026-11-18 | No |

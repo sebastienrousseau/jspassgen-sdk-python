@@ -18,6 +18,7 @@ jspassgen suite's version.
 
 | Version | Status | Supported |
 | :--- | :--- | :--- |
+| `0.0.25` (in development) | Not released | Yes, once released |
 | `0.0.24` (latest) | Released 2026-11-21 | Yes |
 | `0.0.23` | Released 2026-11-20 | No |
 | `0.0.22` | Released 2026-11-18 | No |

@@ -9,7 +9,7 @@ name = "jspassgen"
 # The single source of truth for the version: the package reads it back
 # with importlib.metadata, and scripts/verify-release-versions checks
 # every restatement against this line.
-version = "0.0.24"
+version = "0.0.25"
 description = "Native Python port of the jspassgen password and passphrase core, on the secrets module (in development)."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -65,6 +65,12 @@ docs = [
   # 11.0.0 and below carry GHSA-gm37-52c6-37mw and GHSA-9xwg-3r6f-jcx2.
   "pymdown-extensions>=11.0.1",
 ]
+
+[tool.uv]
+# A floor for a transitive development dependency (pip-audit pulls in
+# filelock through cachecontrol): 4.2.12 and below carry the advisories
+# pip-audit reports (CVE-2026-144334 and others), fixed in 4.3.0.
+constraint-dependencies = ["filelock>=4.3.0"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/jspassgen"]
