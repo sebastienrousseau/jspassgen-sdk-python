@@ -19,6 +19,8 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 - Development tools: ruff moves from 0.17.5 to 0.17.6, hypothesis from
   6.170.15 to 6.170.17 and mkdocs-material from 9.8.1 to 9.8.2. The
   library itself is unchanged.
+- hypothesis moves on to 6.170.27 (#13), a development-only update;
+  no other package in the lock changed.
 
 ### Security
 
