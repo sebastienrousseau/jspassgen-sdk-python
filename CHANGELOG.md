@@ -14,6 +14,20 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
 
+### Changed
+
+- Development tools: ruff moves from 0.17.5 to 0.17.6, hypothesis from
+  6.170.15 to 6.170.17 and mkdocs-material from 9.8.1 to 9.8.2. The
+  library itself is unchanged.
+
+### Security
+
+- The development lock moves filelock, pulled in by pip-audit through
+  cachecontrol, from 4.2.12 to 4.3.2, and `[tool.uv]` sets a 4.3.0
+  floor so no affected version resolves again. pip-audit reported 30
+  advisories against 4.2.12 (CVE-2026-144334 among them). The published
+  package never depended on filelock.
+
 ## [0.0.24] - 2026-11-21
 
 The suite's third lockstep version. The library is unchanged: same

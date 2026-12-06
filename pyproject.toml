@@ -66,6 +66,12 @@ docs = [
   "pymdown-extensions>=11.0.1",
 ]
 
+[tool.uv]
+# A floor for a transitive development dependency (pip-audit pulls in
+# filelock through cachecontrol): 4.2.12 and below carry the advisories
+# pip-audit reports (CVE-2026-144334 and others), fixed in 4.3.0.
+constraint-dependencies = ["filelock>=4.3.0"]
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/jspassgen"]
 
