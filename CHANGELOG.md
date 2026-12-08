@@ -8,6 +8,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.25] - Unreleased
 
+The suite's fourth lockstep version, in step with jspassgen 0.0.25.
+The library is unchanged: same `RandomGeneratorPort` and
+`SecretsRandom`, same behaviour.
+
 ### Fixed
 
 - The release notes' checksums list `SHA256SUMS` itself, so every
