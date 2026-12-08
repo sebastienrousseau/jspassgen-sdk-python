@@ -12,6 +12,12 @@ make sync             # uv sync --frozen: the locked development environment
 The project is built with hatchling and developed with uv; `uv.lock` is
 committed and every `make` target runs with `--frozen`.
 
+The `docs` group (MkDocs) resolves on Python 3.12 and later only
+(`[tool.uv.dependency-groups]` in `pyproject.toml`), so the
+documentation tools never narrow the library's 3.11 floor. `make sync`
+installs every other group, on any supported Python; `make docs` adds
+the `docs` group itself.
+
 ## Layout
 
 | Path | What it holds |

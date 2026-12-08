@@ -72,6 +72,10 @@ docs = [
 # pip-audit reports (CVE-2026-144334 and others), fixed in 4.3.0.
 constraint-dependencies = ["filelock>=4.3.0"]
 
+[tool.uv.dependency-groups]
+# The docs tools resolve on 3.12+ only, so their floor never narrows requires-python.
+docs = { requires-python = ">=3.12" }
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/jspassgen"]
 

@@ -12,6 +12,19 @@ The suite's fifth lockstep version, in step with jspassgen 0.0.26.
 The library is unchanged: same `RandomGeneratorPort` and
 `SecretsRandom`, same behaviour.
 
+### Fixed
+
+- Dependabot's uv updates resolve again. pymdown-extensions 13 needs
+  Python 3.11.5 or later, below the project's `>=3.11` floor, so its
+  update to 13.1.2 had no solution. The `docs` dependency group now
+  resolves on Python 3.12 and later only (`[tool.uv.dependency-groups]`
+  in `pyproject.toml`), so the documentation tools never narrow the
+  library's Python support: `requires-python` stays `>=3.11`. The
+  development lock moves pymdown-extensions from 12.3 (for Python
+  before 3.11.5) and 13.1 to 13.1.2. `make sync` installs every group
+  but `docs`, which `make docs` adds, so the Python 3.11 tests still
+  install. The published package never depended on the docs tools.
+
 ## [0.0.25] - 2026-12-08
 
 The suite's fourth lockstep version, in step with jspassgen 0.0.25.
