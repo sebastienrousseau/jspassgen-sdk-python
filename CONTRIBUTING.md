@@ -23,9 +23,10 @@ make check            # versions, ruff, mypy --strict, complexity, 100% coverage
   bytes modulo a range.
 - **Local only.** No network access, telemetry or logging in the
   library.
-- **Generators follow the conformance kit.** Generators are ported once
-  jspassgen publishes its conformance kit; a generator without the kit's
-  vectors behind it will not be merged.
+- **Generators follow the conformance kit.** Generators are ported
+  against jspassgen's conformance kit (shipped in jspassgen 0.0.21) once
+  it is vendored here; a generator without the kit's vectors behind it
+  will not be merged.
 - **Complexity ceilings.** Every function stays within cyclomatic 10,
   cognitive 15, Halstead difficulty 30 and 60 lines, and every file
   within 500 lines (`make complexity`).

@@ -9,8 +9,8 @@ maintainer is unavailable.
 
 The package is the native Python port of the jspassgen core. Changes are
 weighed against that: agreement with the JavaScript core (proven by the
-conformance kit once it exists), security and clarity over feature
-breadth.
+conformance kit once it is vendored here), security and clarity over
+feature breadth.
 
 ## Roles
 
