@@ -21,6 +21,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   library itself is unchanged.
 - hypothesis moves on to 6.170.27 (#13), a development-only update;
   no other package in the lock changed.
+- CI actions (#15), still pinned by commit SHA: astral-sh/setup-uv
+  10.3.3 to 10.4.2, github/codeql-action 4.39.3 to 4.39.5,
+  actions/setup-node 7.1.0 to 7.2.0 and ossf/scorecard-action 2.5.0 to
+  2.6.0. No action is added.
 
 ### Security
 
