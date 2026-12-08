@@ -221,7 +221,7 @@ Start above covers it. Runnable examples arrive with the generators.
 ## Development
 
 ```bash
-mise install   # Python 3.14, uv 0.13.1, Node 24 (mise.toml)
+mise install   # Python 3.14, uv 0.13.1, Node 24.23.0 (mise.toml)
 make check     # versions, ruff, mypy --strict, complexity, 100% coverage
 make audit     # pip-audit over every locked dependency
 make build     # build and check the sdist and wheel

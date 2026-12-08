@@ -5,7 +5,7 @@
 ## Setup
 
 ```sh
-mise install          # Python 3.14, uv 0.13.1, Node 24 (mise.toml)
+mise install          # Python 3.14, uv 0.13.1, Node 24.23.0 (mise.toml)
 make sync             # uv sync --frozen: the locked development environment
 ```
 

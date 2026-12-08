@@ -25,6 +25,13 @@ The library is unchanged: same `RandomGeneratorPort` and
   but `docs`, which `make docs` adds, so the Python 3.11 tests still
   install. The published package never depended on the docs tools.
 
+### Changed
+
+- `mise.toml` pins Node 24.23.0 instead of the floating `24`. It
+  bundles npm 11.21.3, which honours npm's `min-release-age` setting;
+  npm 11.9.0, bundled with Node 24.14.0, ignores it. Node only runs
+  markdownlint here.
+
 ## [0.0.25] - 2026-12-08
 
 The suite's fourth lockstep version, in step with jspassgen 0.0.25.
