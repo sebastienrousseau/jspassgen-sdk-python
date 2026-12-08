@@ -8,6 +8,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.25] - Unreleased
 
+The suite's fourth lockstep version, in step with jspassgen 0.0.25.
+The library is unchanged: same `RandomGeneratorPort` and
+`SecretsRandom`, same behaviour.
+
 ### Fixed
 
 - The release notes' checksums list `SHA256SUMS` itself, so every
@@ -19,6 +23,12 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 - Development tools: ruff moves from 0.17.5 to 0.17.6, hypothesis from
   6.170.15 to 6.170.17 and mkdocs-material from 9.8.1 to 9.8.2. The
   library itself is unchanged.
+- hypothesis moves on to 6.170.27 (#13), a development-only update;
+  no other package in the lock changed.
+- CI actions (#15), still pinned by commit SHA: astral-sh/setup-uv
+  10.3.3 to 10.4.2, github/codeql-action 4.39.3 to 4.39.5,
+  actions/setup-node 7.1.0 to 7.2.0 and ossf/scorecard-action 2.5.0 to
+  2.6.0. No action is added.
 
 ### Security
 

@@ -10,7 +10,8 @@ Its value is that a Python caller gets the same passwords, entropy and
 errors as the JavaScript core, generated on their own machine from the
 OS CSPRNG, with nothing sent anywhere. Today it holds the random port
 and its `secrets` adapter only; the generators wait for the core's
-conformance kit. Read [CONTRIBUTING.md](CONTRIBUTING.md) and
+conformance kit (shipped in jspassgen 0.0.21) to be vendored here.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and
 [DEVELOPMENT.md](DEVELOPMENT.md) as well.
 
 ## Rules
