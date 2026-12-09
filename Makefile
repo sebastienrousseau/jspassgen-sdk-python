@@ -13,8 +13,11 @@ RUN  = $(UV) run --frozen
 
 check: sync versions lint format-check typecheck complexity coverage
 
+# Every group but docs, which resolves on Python 3.12+ only
+# ([tool.uv.dependency-groups]) while the tests run on 3.11 too;
+# `make docs` installs it.
 sync:
-	$(UV) sync --frozen --all-groups
+	$(UV) sync --frozen --all-groups --no-group docs
 
 versions:
 	./scripts/verify-release-versions

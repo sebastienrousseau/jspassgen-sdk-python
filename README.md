@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen/main/.github/assets/logo.svg" alt="jspassgen logo" width="128" />
+  <img src="https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg" alt="jspassgen logo" width="128" />
 </p>
 
 <h1 align="center">jspassgen-sdk-python</h1>
@@ -62,10 +62,10 @@
 ### As a Python library
 
 `release.yml` publishes each signed tag to PyPI through trusted
-publishing. Install 0.0.25, the latest release, with pip:
+publishing. Install 0.0.26, the latest release, with pip:
 
 ```bash
-pip install jspassgen==0.0.25
+pip install jspassgen==0.0.26
 python -c 'import jspassgen; print(jspassgen.__version__)'
 ```
 
@@ -136,7 +136,7 @@ conformance kit as its generators land.
 | [`jspassgen-sdk-cpp`](https://github.com/sebastienrousseau/jspassgen-sdk-cpp) | Native C++17 port on the OS CSPRNG | C++ programs |
 | [`jspassgen.github.io`](https://github.com/sebastienrousseau/jspassgen.github.io) | Source of [jspassgen.com](https://jspassgen.com) | Evaluating the suite |
 
-Every member ships at 0.0.25, the suite's fourth lockstep release: the
+Every member ships at 0.0.26, the suite's fifth lockstep release: the
 core, CLI, MCP and LSP servers on npm, the Python, Rust, Java and .NET
 SDKs on PyPI, crates.io, Maven Central and NuGet, and the C++ SDK and
 the site as GitHub releases. The table gives each member's purpose, and
@@ -221,7 +221,7 @@ Start above covers it. Runnable examples arrive with the generators.
 ## Development
 
 ```bash
-mise install   # Python 3.14, uv 0.13.1, Node 24 (mise.toml)
+mise install   # Python 3.14, uv 0.13.1, Node 24.23.0 (mise.toml)
 make check     # versions, ruff, mypy --strict, complexity, 100% coverage
 make audit     # pip-audit over every locked dependency
 make build     # build and check the sdist and wheel
@@ -249,6 +249,9 @@ client. Error messages name the argument but never repeat its value.
 `random_int` is unbiased by rejection sampling, and the tests check its
 output for uniformity (chi-squared) and against the share a modulo would
 give.
+
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17853).
 
 Report vulnerabilities according to [`SECURITY.md`](SECURITY.md).
 
