@@ -56,6 +56,7 @@ nav:
   - Architecture: ARCHITECTURE.md
   - Policies: POLICIES.md
   - Roadmap: ROADMAP.md
+  - Decisions: adr/index.md
   - Releases:
       - 0.0.25: releases/0.0.25.md
       - 0.0.24: releases/0.0.24.md

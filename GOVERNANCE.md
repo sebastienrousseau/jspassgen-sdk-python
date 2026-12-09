@@ -27,7 +27,7 @@ feature breadth.
   maintainer merges it once CI is green.
 - **Significant changes** (a breaking change to the public API, a new
   dependency, a change to how randomness is drawn) start as an issue and
-  get an ADR in `docs/adr/`.
+  get an ADR in [`docs/adr/`](docs/adr/index.md).
 - **Behaviour shared with the core** (generators, entropy, error codes,
   the order of random draws) is decided in
   [jspassgen](https://github.com/sebastienrousseau/jspassgen) and lands
