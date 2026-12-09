@@ -37,6 +37,10 @@ The library is unchanged: same `RandomGeneratorPort` and
 
 ### Changed
 
+- Dependabot waits 7 days after a release before it proposes an update
+  (`cooldown` `default-days: 7` on every ecosystem in
+  `.github/dependabot.yml`), the minimum release age applied to every
+  dependency. Security updates are not delayed.
 - `mise.toml` pins Node 24.23.0 instead of the floating `24`. It
   bundles npm 11.21.3, which honours npm's `min-release-age` setting;
   npm 11.9.0, bundled with Node 24.14.0, ignores it. Node only runs
