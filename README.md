@@ -250,6 +250,9 @@ client. Error messages name the argument but never repeat its value.
 output for uniformity (chi-squared) and against the share a modulo would
 give.
 
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17853).
+
 Report vulnerabilities according to [`SECURITY.md`](SECURITY.md).
 
 ---

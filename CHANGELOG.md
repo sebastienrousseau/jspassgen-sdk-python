@@ -12,6 +12,12 @@ The suite's fifth lockstep version, in step with jspassgen 0.0.26.
 The library is unchanged: same `RandomGeneratorPort` and
 `SecretsRandom`, same behaviour.
 
+### Added
+
+- The README's Security section links the project's [OpenSSF Best
+  Practices entry](https://www.bestpractices.dev/projects/17853), which
+  reached the passing level on 2026-12-09.
+
 ### Fixed
 
 - Dependabot's uv updates resolve again. pymdown-extensions 13 needs
