@@ -31,6 +31,10 @@ The library is unchanged: same `RandomGeneratorPort` and
   bundles npm 11.21.3, which honours npm's `min-release-age` setting;
   npm 11.9.0, bundled with Node 24.14.0, ignores it. Node only runs
   markdownlint here.
+- The README logo loads from cloudcdn.pro
+  (`https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg`), as every
+  image in the suite does, instead of from the core repository on
+  raw.githubusercontent.com.
 
 ## [0.0.25] - 2026-12-08
 
