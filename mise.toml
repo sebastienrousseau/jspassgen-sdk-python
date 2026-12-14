@@ -3,7 +3,9 @@
 # Pinned toolchain: `mise install` provides these; CI installs the same
 # uv. The Python floor is 3.11 (pyproject.toml); 3.14 is the development
 # interpreter, and CI tests 3.11 to 3.14. Node runs markdownlint (npx).
+# Node is pinned exactly: 24.23.0 bundles npm 11.21.3, which honours
+# npm's min-release-age setting; npm 11.9.0 (Node 24.14.0) ignores it.
 [tools]
 python = "3.14"
 uv = "0.13.1"
-node = "24"
+node = "24.23.0"

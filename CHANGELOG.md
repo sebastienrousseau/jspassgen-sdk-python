@@ -6,6 +6,50 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.26] - 2026-12-10
+
+The suite's fifth lockstep version, in step with jspassgen 0.0.26.
+The library is unchanged: same `RandomGeneratorPort` and
+`SecretsRandom`, same behaviour.
+
+### Added
+
+- `docs/adr/index.md`, the index of this SDK's architecture decision
+  records, which `GOVERNANCE.md` already named but did not exist. It
+  has no record yet, points to the suite-wide records, and is in the
+  manual's navigation.
+- The README's Security section links the project's [OpenSSF Best
+  Practices entry](https://www.bestpractices.dev/projects/17853), which
+  reached the passing level on 2026-12-09.
+
+### Fixed
+
+- Dependabot's uv updates resolve again. pymdown-extensions 13 needs
+  Python 3.11.5 or later, below the project's `>=3.11` floor, so its
+  update to 13.1.2 had no solution. The `docs` dependency group now
+  resolves on Python 3.12 and later only (`[tool.uv.dependency-groups]`
+  in `pyproject.toml`), so the documentation tools never narrow the
+  library's Python support: `requires-python` stays `>=3.11`. The
+  development lock moves pymdown-extensions from 12.3 (for Python
+  before 3.11.5) and 13.1 to 13.1.2. `make sync` installs every group
+  but `docs`, which `make docs` adds, so the Python 3.11 tests still
+  install. The published package never depended on the docs tools.
+
+### Changed
+
+- Dependabot waits 7 days after a release before it proposes an update
+  (`cooldown` `default-days: 7` on every ecosystem in
+  `.github/dependabot.yml`), the minimum release age applied to every
+  dependency. Security updates are not delayed.
+- `mise.toml` pins Node 24.23.0 instead of the floating `24`. It
+  bundles npm 11.21.3, which honours npm's `min-release-age` setting;
+  npm 11.9.0, bundled with Node 24.14.0, ignores it. Node only runs
+  markdownlint here.
+- The README logo loads from cloudcdn.pro
+  (`https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg`), as every
+  image in the suite does, instead of from the core repository on
+  raw.githubusercontent.com.
+
 ## [0.0.25] - 2026-12-08
 
 The suite's fourth lockstep version, in step with jspassgen 0.0.25.
